@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# n8n
+.n8n/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# OS files
+Thumbs.db
+
+# Build
+dist/
+
+# Secrets
+secrets.json

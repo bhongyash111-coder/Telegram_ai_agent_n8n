@@ -1,0 +1,4 @@
+Notes:
+- After this scaffold is created, copy your screenshot images from the original attachments into `assets/`.
+- Optionally, add `examples/n8n-workflow.json` by exporting from n8n (Workflows -> Export).
+- I can also generate a sample n8n JSON skeleton if you want — say "generate skeleton".
